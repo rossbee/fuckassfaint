@@ -1,0 +1,149 @@
+{
+  "entity.player.attack.crit": {
+    "sounds": [
+      {
+        "name": "entity/player/attack/crit1",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/crit2",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/crit3",
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.entity.player.attack.crit"
+  },
+  "entity.player.attack.knockback": {
+    "sounds": [
+      {
+        "name": "entity/player/attack/knockback1",
+        "volume": 0.4
+      },
+      {
+        "name": "entity/player/attack/knockback2",
+        "volume": 0.4
+      },
+      {
+        "name": "entity/player/attack/knockback3",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/knockback4",
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.entity.player.attack.knockback"
+  },
+  "entity.player.attack.nodamage": {
+    "sounds": [
+      {
+        "name": "entity/player/attack/weak1",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/weak2",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/weak3",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/weak4",
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.entity.player.attack.weak"
+  },
+  "entity.player.attack.strong": {
+    "sounds": [
+      {
+        "name": "entity/player/attack/strong1",
+        "volume": 0.6
+      },
+      {
+        "name": "entity/player/attack/strong2",
+        "volume": 0.6
+      },
+      {
+        "name": "entity/player/attack/strong3",
+        "volume": 0.6
+      },
+      {
+        "name": "entity/player/attack/strong4",
+        "volume": 0.6
+      },
+      {
+        "name": "entity/player/attack/strong5",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/strong6",
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.entity.player.attack.strong"
+  },
+  "entity.player.attack.sweep": {
+    "sounds": [
+      {
+        "name": "entity/player/attack/sweep1",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/sweep2",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/sweep3",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/sweep4",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/sweep5",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/sweep6",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/sweep6",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/sweep7",
+        "volume": 0.9
+      }
+    ],
+    "replace": true,
+    "subtitle": "subtitles.entity.player.attack.sweep"
+  },
+  "entity.player.attack.weak": {
+    "sounds": [
+      {
+        "name": "entity/player/attack/weak1",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/weak2",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/weak3",
+        "volume": 0.7
+      },
+      {
+        "name": "entity/player/attack/weak4",
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.entity.player.attack.weak"
+  }
+}
